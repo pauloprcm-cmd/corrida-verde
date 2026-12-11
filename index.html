@@ -19,7 +19,7 @@
 <body>
 <main>
 <h1>Corrida Verde</h1>
-<p class="data">Última atualização: 20 de novembro de 2026 · Responsável: Curcino Store · <a href="mailto:curcinostore@gmail.com">curcinostore@gmail.com</a></p>
+<p class="data">Última atualização: 11 de dezembro de 2026 · Responsável: Curcino Store · <a href="mailto:curcinostore@gmail.com">curcinostore@gmail.com</a></p>
 <nav><a href="#termos">Termos de uso</a><a href="#privacidade">Política de privacidade</a></nav>
 
 <h2 id="termos">Termos de uso</h2>
@@ -78,10 +78,10 @@
 
 <h2 id="privacidade">Política de privacidade</h2>
 
-<p>O Corrida Verde não tem cadastro e não tem login. Tudo o que ele lê ou guarda fica no seu celular. As exceções são um número que identifica o aparelho, usado para controlar o período grátis e a cota diária (item 6), e as conversas que você mesmo inicia no "Fale conosco" (item 7). Esta política explica o que o app usa e para quê, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+<p>O Corrida Verde não tem cadastro e não tem login. Tudo o que ele lê ou guarda fica no seu celular. As exceções são um número que identifica o aparelho, usado para controlar o período grátis e a cota diária (item 6), as conversas que você mesmo inicia no "Fale conosco" (item 7) e o diagnóstico que você envia ou autoriza (item 8). Esta política explica o que o app usa e para quê, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 
 <h3>1. O que o app lê na tela (Serviço de Acessibilidade)</h3>
-<p>Com a sua permissão, o app lê o texto das ofertas de corrida da Uber e da 99 (valor, distância, tempo, endereços) e os avisos de radar do Waze e da navegação da 99. Quando o texto da oferta não está disponível para leitura (como na 99 e, na versão da Google Play, na Uber), ele tira uma foto da tela da oferta para ler o texto e <strong>apaga a foto na hora</strong>. A leitura é feita no próprio celular. O app não lê nenhum outro aplicativo, não lê mensagens, senhas ou dados de banco.</p>
+<p>Com a sua permissão, o app lê o texto das ofertas de corrida da Uber e da 99 (valor, distância, tempo, endereços) e os avisos de radar do Waze e da navegação da 99. Quando o texto da oferta não está disponível para leitura (como na 99 e, na versão da Google Play, na Uber), ele tira uma foto da tela da oferta para ler o texto e <strong>apaga a foto na hora</strong>. A leitura é feita no próprio celular. A exceção é o <strong>modo diagnóstico</strong> (item 8): só com ele ligado, o app guarda no celular a foto de algumas ofertas, para você poder mandar à equipe. O app não lê nenhum outro aplicativo, não lê mensagens, senhas ou dados de banco.</p>
 <p>Antes de ligar a leitura, o app mostra um aviso explicando isso, e você escolhe <strong>Concordo</strong> ou <strong>Agora não</strong>. Você pode desligar a leitura quando quiser, nas configurações de Acessibilidade do Android.</p>
 
 <h3>2. O que fica guardado no celular</h3>
@@ -116,7 +116,8 @@
   <li>o dia em que o app foi aberto pela primeira vez e quantas ofertas foram contadas no dia;</li>
   <li>o <strong>último dia em que o app falou com o servidor</strong> (só a data, sem a hora; a cada dia ela é trocada pela nova, sem formar histórico), para sabermos quantos aparelhos estão usando o app;</li>
   <li>o código de liberação, se você recebeu um e digitou nos Ajustes;</li>
-  <li>quantas ofertas da Uber e da 99 o app conseguiu ler e quantas viu sem conseguir ler (só os números, sem nada da tela), para descobrirmos logo quando a Uber ou a 99 mudam a tela e avisarmos todos os motoristas.</li>
+  <li>quantas ofertas da Uber e da 99 o app conseguiu ler e quantas viu sem conseguir ler (só os números, sem nada da tela), para descobrirmos logo quando a Uber ou a 99 mudam a tela e avisarmos todos os motoristas;</li>
+  <li>quantas vezes o app mostrou o convite ao diagnóstico e quantas vezes ele foi ligado, e quantas vezes o celular esquentou e a leitura foi pausada para ele esfriar (só os números), para sabermos se o app pesa nos celulares.</li>
 </ul>
 <p>Não vão para o servidor: nome, telefone, e-mail, conta Google, localização, valores ou endereços das ofertas, ganhos, gastos nem recibos. Se você recebeu um código de liberação por e-mail, guardamos o seu nome e o e-mail usados para enviá-lo.</p>
 <p>O servidor fica na Amazon Web Services (AWS), nos Estados Unidos. A conexão é protegida (HTTPS) e só o desenvolvedor tem acesso. O uso desse número e dessas datas tem como base o legítimo interesse de evitar fraude no período grátis e de saber quantos aparelhos usam o app (LGPD, art. 7º, IX) e ele fica guardado enquanto o app estiver disponível. A versão instalada fora da Google Play não usa o servidor.</p>
@@ -125,16 +126,22 @@
 <p>Quando você abre o <strong>Fale conosco</strong> e escreve, a conversa vai para o nosso servidor na AWS e é respondida pelo Enzo, um assistente automático feito com inteligência artificial (Claude, da Anthropic, pelo serviço Amazon Bedrock, nos Estados Unidos). Junto com a primeira mensagem o app manda o estado do celular para o assistente ajudar sem perguntar: versão do app, marca e modelo do celular, versão do Android, perfil (taxista ou motorista de app), se a leitura está ligada e se a bateria está liberada. Não vão nome, telefone, e-mail nem localização.</p>
 <ul>
   <li><strong>A conversa</strong> fica guardada no servidor, presa ao número do aparelho do item 6, e é apagada 60 dias depois da última mensagem. Uma cópia fica no seu celular, em "Conversas anteriores".</li>
-  <li><strong>Prints, vídeos e diagnóstico</strong> que você escolhe mandar para a equipe ficam numa pasta fechada da AWS, só para resolver o seu atendimento, e são apagados em 30 dias. Eles podem mostrar endereço ou nome de passageiro que estavam na tela: mande só a parte com o problema. Um print que o assistente pedir é lido por ele.</li>
+  <li><strong>Prints, vídeos e diagnóstico</strong> que você manda para a equipe (pelo Fale conosco ou pelo convite do item 8) ficam numa pasta fechada da AWS, só para resolver o seu atendimento, e são apagados em 30 dias. Eles podem mostrar endereço ou nome de passageiro que estavam na tela: mande só a parte com o problema. Um print que o assistente pedir é lido por ele.</li>
   <li>Quando o caso passa para a equipe, avisamos por e-mail o nosso endereço de suporte, com a conversa.</li>
 </ul>
 <p>O assistente roda dentro da AWS (Amazon Bedrock): pelas regras desse serviço, as mensagens não são usadas para treinar modelos de inteligência artificial e não são repassadas à Anthropic. A base legal é a execução do atendimento que você pediu (LGPD, art. 7º, V).</p>
 
 <h3>8. Quando mais algo sai do celular</h3>
-<p>Fora os itens 6 e 7, só quando <strong>você</strong> manda: ao enviar um recibo ou um código Pix pelo WhatsApp ou e-mail, ao guardar uma cópia dos seus dados, ou ao tocar em <strong>Enviar diagnóstico</strong> (o diagnóstico tem o texto que o app leu das ofertas e serve para corrigir a leitura).</p>
+<p>Fora os itens 6 e 7, só quando <strong>você</strong> manda: ao enviar um recibo ou um código Pix pelo WhatsApp ou e-mail, ao guardar uma cópia dos seus dados, ou ao enviar o <strong>diagnóstico</strong>.</p>
+<p>O diagnóstico serve para corrigir a leitura. Ele tem o texto que o app leu das ofertas e a foto da tela de algumas delas (as últimas, as que ficaram sem aviso e as que você marcar com "Leu errado"), que podem mostrar endereços. Ele sai do celular de dois jeitos:</p>
+<ul>
+  <li>quando você toca em <strong>Enviar diagnóstico</strong> (nos Ajustes ou no Fale conosco). Antes de enviar, o app mostra o que vai;</li>
+  <li>pelo <strong>convite ao diagnóstico</strong>: quando o app vê ofertas que não conseguiu ler, ele pode convidar você a ajudar. Se você tocar em <strong>Ligar o diagnóstico</strong>, o app guarda as próximas 3 ofertas que não conseguir ler (o texto e a foto da tela de cada uma) e <strong>envia sozinho</strong> para a equipe, abrindo um atendimento com protocolo, e depois desliga. Antes desse toque, nada é enviado.</li>
+</ul>
+<p>O modo diagnóstico desliga sozinho em 1 hora, e na hora se o celular esquentar. As fotos que ele guarda ficam só no celular até você enviar, limpar o diagnóstico ou, as reservadas, por até um dia.</p>
 
 <h3>9. Compartilhamento</h3>
-<p>O app não vende, não aluga e não compartilha seus dados com ninguém. A AWS só guarda e processa para nós o número do item 6 e as conversas e anexos do item 7, e não pode usá-los para outra coisa. Não tem anúncios.</p>
+<p>O app não vende, não aluga e não compartilha seus dados com ninguém. A AWS só guarda e processa para nós o número do item 6 e as conversas e anexos dos itens 7 e 8, e não pode usá-los para outra coisa. Não tem anúncios.</p>
 
 <h3>10. Seus direitos e como apagar os dados</h3>
 <p>Como os dados ficam no seu celular, você tem o controle deles: pode corrigir ou apagar lançamentos no próprio app, e ao desinstalar o app (ou limpar os dados dele nas configurações do Android) tudo é apagado. Se o backup do Android estiver ligado, a cópia na sua conta Google pode ser apagada nas configurações de backup do Google.</p>
@@ -142,7 +149,7 @@
 <h3 id="exclusao">Como pedir a exclusão dos seus dados</h3>
 <p>O Corrida Verde (Curcino Store) não tem conta: os dados do app ficam no seu celular e se apagam ao desinstalar o app ou limpar os dados dele.</p>
 <p>O número do aparelho do item 6 não traz nome nem e-mail, por isso não conseguimos achá-lo por um pedido feito por e-mail; ele continua guardado para que o período grátis não recomece. O nome e o e-mail de quem recebeu um código de liberação podem ser apagados a pedido.</p>
-<p>Para apagar antes do prazo uma conversa do Fale conosco e os anexos dela, mande o número do protocolo (aparece no alto da conversa) para o e-mail abaixo.</p>
+<p>Para apagar antes do prazo uma conversa do Fale conosco, ou um diagnóstico enviado pelo convite, e os anexos dele, mande o número do protocolo (aparece no alto da conversa ou no aviso "Recebemos, obrigado") para o e-mail abaixo.</p>
 <p>Para pedir que o diagnóstico que você enviou ou os dados do código de liberação sejam apagados, mande um e-mail para <a href="mailto:curcinostore@gmail.com?subject=Excluir%20meus%20dados%20do%20Corrida%20Verde">curcinostore@gmail.com</a> com o assunto "Excluir meus dados do Corrida Verde", do mesmo endereço ou número de onde enviou o diagnóstico. A exclusão é feita em até 15 dias e nada é guardado depois disso.</p>
 
 <h3>11. Crianças</h3>
